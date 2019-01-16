@@ -109,7 +109,11 @@
 
 ---
 
-## Initiative and Epic boardwalks JB + MJ (Business value driver, Daily decision maker)
+## Initiative boardwalk 
+* This is in Jira only at the moment [Insert URL here](Insert URL here)
+
+
+## Epic boardwalk JB + MJ (Business value driver, Daily decision maker)
 * This is a positive example - we don't do a positive and a negative example for the epic boardwalk (we do both for the daily stand-up board).
 * Things to talk about:
   * Explain that the boardwalk could typically be weekly
@@ -148,7 +152,7 @@
 * Encourages the team to be able to adapt during the sprint (to meet the goal), rather than feeling they have a fixed scope. i.e. it elevates the notion of a goal above the nebulous notion of "requirements"
 * Improves value delivery by improving focus and therefore flow
 * Provides a mechanism to ensure things without much value don't slip in (either before or during the sprint)
-* Promotes team cohesion - vehicle for collaboration.  And actively discourages individual silo'ed work.
+* Promotes team cohesion - vehicle for collaboration.  And actively discourages individual silo'ed work. Team spirit.
   
 ---
 ## Backlog prioritisation exercise (Business value driver, Daily decision maker, Vision keeper)
@@ -159,6 +163,39 @@ These two items can be referred up to the PMT:
 
 This one below would go to the PO, who would probably put it in the following sprint. Shouldn't be any need to involve the PMT, as it's only 2 days.
   * _An application manager has gone straight to a team member and asked them to do something. 2 days work. Has some value but not related to the sprint goal._
+---
+The problem with flat backlogs
+* This is in Jira only at the moment 
+  * [Flat backlog](Insert URL 1 here)
+  * [Non flat backlog](Insert URL 2 here)
+
+a flat product backlog is a laundry list of ‘stuff to do’ that will ultimately provide value to the customer. These actionable items are prioritised (top to bottom) in the order the value will be delivered. If a team is practicing Scrum the backlog is then split into future sprints to provide an indication of what will be delivered and when.
+
+Cant see the wood for the trees. Big picture and overarching business value are both lost due to a muddy mess of disparate small things not pulled together. Typically prioritised in weird and wonderful ways because thee is too much to make sensible priority calls.
+
+A flat backlog is a bag of context-free mulch.
+
+How do you pick an item from a list, and deem it the thing that’s going to provide the most value to your customers, without that additional context?
+
+### Shortcomings of a Flat Product Backlog
+* The flat backlog makes it impossible to discover the ‘backbone’ of your product — the customers interaction experience with the product
+* Arranging user stories in the order they’ll be delivered doesn’t help a product manager explain to others what the system does?
+* The flat backlog provides no context or ‘big picture’ around the work a team is doing
+* A flat backlog makes it hard for the product manager to determine if they’ve identified the relevant user stories
+Release planning is difficult with a flat backlog. How do you prioritise what to build first in an endless laundry list?
+
+### Non Flat Product Backlogs
+provides context for teams by answering the following questions:
+
+Why are we building this?
+Who are we building this for?
+What value will the solution provide for the customer and when?
+
+
+
+### What A Non flat backlog Achieves that a Flat Product Backlog Can’t
+* Focus on Desired Customer Outcomes: rich visualisation enables identification and implementation of features based on customer outcomes
+* Prioritising Actions Based on Value to the Customer: Tying small things together to see where they have come from enables you to see and prioritise at a higher level to be able to achieve agility through the art of maximising the amount of work not done so you can go faster. Working smarter not harder.
 
 ---
 
