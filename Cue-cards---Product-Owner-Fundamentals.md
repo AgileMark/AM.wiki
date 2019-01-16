@@ -164,10 +164,12 @@ These two items can be referred up to the PMT:
 This one below would go to the PO, who would probably put it in the following sprint. Shouldn't be any need to involve the PMT, as it's only 2 days.
   * _An application manager has gone straight to a team member and asked them to do something. 2 days work. Has some value but not related to the sprint goal._
 ---
-The problem with flat backlogs
+## The problem with flat backlogs
 * This is in Jira only at the moment 
   * [Flat backlog](Insert URL 1 here)
   * [Non flat backlog](Insert URL 2 here)
+
+https://www.jpattonassociates.com/the-new-backlog/
 
 a flat product backlog is a laundry list of ‘stuff to do’ that will ultimately provide value to the customer. These actionable items are prioritised (top to bottom) in the order the value will be delivered. If a team is practicing Scrum the backlog is then split into future sprints to provide an indication of what will be delivered and when.
 
